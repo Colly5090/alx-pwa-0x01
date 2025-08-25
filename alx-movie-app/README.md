@@ -100,3 +100,24 @@ As part of RapidAPI’s platform, this API enforces usage limits based on our fr
 
 - **Cache Responses:** Cache static data (like movie details) on your end to reduce repeated API calls.
 - **Monitor Usage:** Periodically check usage stats on RapidAPI to avoid unexpected cutoffs.
+
+## Progressive Web App
+
+Transforms the Cine Seek movie application into a Progressive Web App (PWA) using Next.js and the next-pwa package.
+
+### Install Necessary Dependencies
+
+npm i @ducanh2912/next-pwa
+npm i -D webpack
+
+### Configure PWA in Next.js
+
+Update the next.config.mjs file to integrate the next-pwa package.
+
+### Create a Web App Manifest
+
+Set up a manifest.json file to define the PWA’s metadata.
+
+### Link the Manifest in \_document.js
+
+Ensure the manifest is linked in your application for PWA functionality.
